@@ -17,8 +17,8 @@ with a catalog of 114,000 tracks across 125 genres.
    danceability or energy?
 
 ## Data
-- [Most Streamed Spotify Songs 2023](link) (Kaggle): streams, release date, chart data
-- [Spotify Tracks Dataset](link): popularity, genre and audio features
+- [Most Streamed Spotify Songs 2023](https://www.kaggle.com/code/rajatraj0502/most-streamed-spotify-songs-2023) (Kaggle): streams, release date, chart data
+- [Spotify Tracks Dataset](https://www.kaggle.com/code/jessieangelica/spotify-tracks-dataset) (Kaggle): popularity, genre and audio features
 
 ## Method
 SQL in Google BigQuery. (To be completed)
