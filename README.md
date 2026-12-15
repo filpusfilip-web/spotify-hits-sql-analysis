@@ -68,6 +68,15 @@ Question 5.
 | 9    | Arctic Monkeys  | 5.57  | 16.7 | 27.8 |
 | 10   | Imagine Dragons | 5.27  | 15.8 | 26.4 |
 
+Question 6.
+| Dataset    | Tempo (BPM) | Danceability | Energy | Valence |
+|------------|------------:|-------------:|-------:|--------:|
+| All tracks | 122 | 56 | 63 | 47 |
+| Top 2023   | 123 | 67 | 64 | 51 |
+| Difference | +1  | **+11** | +1 | +4 |
+
+*Danceability, energy and valence on a 0–100 scale. All tracks deduplicated to one row per track_id.*
+
 *Estimated lifetime streaming revenue from songs on the 2023 list, assuming USD 0.003–0.005 per stream. Revenue is shared between labels, songwriters and artists, so the artist's own share is lower.*
 
 ## Data
