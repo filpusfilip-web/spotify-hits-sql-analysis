@@ -54,6 +54,21 @@ Question 4.
 | 2018–2021      | 161,413,289,867 | 202 | 32.98 | 21.20 |
 | Before 2018    | 185,834,676,609 | 174 | 37.97 | 18.26 |
 
+Question 5.
+| Rank | Artist          | Streams (bn) | Revenue low (USD m) | Revenue high (USD m) |
+|-----:|-----------------|-------------:|--------------------:|---------------------:|
+| 1    | The Weeknd      | 14.19 | 42.6 | 70.9 |
+| 2    | Taylor Swift    | 14.05 | 42.2 | 70.3 |
+| 3    | Ed Sheeran      | 13.91 | 41.7 | 69.5 |
+| 4    | Harry Styles    | 11.61 | 34.8 | 58.0 |
+| 5    | Bad Bunny       | 10.00 | 30.0 | 50.0 |
+| 6    | Olivia Rodrigo  | 7.44  | 22.3 | 37.2 |
+| 7    | Eminem          | 6.18  | 18.6 | 30.9 |
+| 8    | Bruno Mars      | 5.85  | 17.5 | 29.2 |
+| 9    | Arctic Monkeys  | 5.57  | 16.7 | 27.8 |
+| 10   | Imagine Dragons | 5.27  | 15.8 | 26.4 |
+
+*Estimated lifetime streaming revenue from songs on the 2023 list, assuming USD 0.003–0.005 per stream. Revenue is shared between labels, songwriters and artists, so the artist's own share is lower.*
 
 ## Data
 - [Most Streamed Spotify Songs 2023](https://www.kaggle.com/code/rajatraj0502/most-streamed-spotify-songs-2023) (Kaggle): streams, release date, chart data
