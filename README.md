@@ -17,7 +17,7 @@ with a catalog of 114,000 tracks across 125 genres.
    danceability or energy?
 
 ## Results
-Question 3.
+### Question 3.
 | Rank | Artist          | Streams (bn) | Share (%) |
 |-----:|-----------------|-------------:|----------:|
 | 1    | The Weeknd      | 14.19 | 2.90 |
@@ -46,7 +46,7 @@ Question 3.
 | 9    | Closer            | The Chainsmokers, Halsey      | 2.59 | 2016 |
 | 10   | Starboy           | The Weeknd, Daft Punk         | 2.57 | 2016 |
 
-Question 4.
+### Question 4.
 | Release period | Streams | Songs | Stream share (%) | Track share (%) |
 |----------------|--------:|------:|-----------------:|----------------:|
 | 2023           | 25,808,484,104  | 175 | 5.27  | 18.36 |
@@ -54,7 +54,7 @@ Question 4.
 | 2018–2021      | 161,413,289,867 | 202 | 32.98 | 21.20 |
 | Before 2018    | 185,834,676,609 | 174 | 37.97 | 18.26 |
 
-Question 5.
+### Question 5.
 | Rank | Artist          | Streams (bn) | Revenue low (USD m) | Revenue high (USD m) |
 |-----:|-----------------|-------------:|--------------------:|---------------------:|
 | 1    | The Weeknd      | 14.19 | 42.6 | 70.9 |
@@ -70,7 +70,7 @@ Question 5.
 
 *Estimated lifetime streaming revenue from songs on the 2023 list, assuming USD 0.003–0.005 per stream. Revenue is shared between labels, songwriters and artists, so the artist's own share is lower.*
 
-Question 6.
+### Question 6.
 | Dataset    | Tempo (BPM) | Danceability | Energy | Valence |
 |------------|------------:|-------------:|-------:|--------:|
 | All tracks | 122 | 56 | 63 | 47 |
