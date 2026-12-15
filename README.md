@@ -16,6 +16,45 @@ with a catalog of 114,000 tracks across 125 genres.
 6. Do 2023's hits differ from the average track in tempo,
    danceability or energy?
 
+## Results
+Question 3.
+| Rank | Artist          | Streams (bn) | Share (%) |
+|-----:|-----------------|-------------:|----------:|
+| 1    | The Weeknd      | 14.19 | 2.90 |
+| 2    | Taylor Swift    | 14.05 | 2.87 |
+| 3    | Ed Sheeran      | 13.91 | 2.84 |
+| 4    | Harry Styles    | 11.61 | 2.37 |
+| 5    | Bad Bunny       | 10.00 | 2.04 |
+| 6    | Olivia Rodrigo  | 7.44  | 1.52 |
+| 7    | Eminem          | 6.18  | 1.26 |
+| 8    | Bruno Mars      | 5.85  | 1.19 |
+| 9    | Arctic Monkeys  | 5.57  | 1.14 |
+| 10   | Imagine Dragons | 5.27  | 1.08 |
+
+**The top 10 artists account for 19.21 % of all streams.**
+
+| Rank | Track             | Artist                        | Streams (bn) | Released |
+|-----:|-------------------|-------------------------------|-------------:|---------:|
+| 1    | Blinding Lights   | The Weeknd                    | 3.70 | 2019 |
+| 2    | Shape of You      | Ed Sheeran                    | 3.56 | 2017 |
+| 3    | Someone You Loved | Lewis Capaldi                 | 2.89 | 2018 |
+| 4    | Dance Monkey      | Tones and I                   | 2.86 | 2019 |
+| 5    | Sunflower         | Post Malone, Swae Lee         | 2.81 | 2018 |
+| 6    | One Dance         | Drake, WizKid, Kyla           | 2.71 | 2016 |
+| 7    | STAY              | Justin Bieber, The Kid Laroi  | 2.67 | 2021 |
+| 8    | Believer          | Imagine Dragons               | 2.59 | 2017 |
+| 9    | Closer            | The Chainsmokers, Halsey      | 2.59 | 2016 |
+| 10   | Starboy           | The Weeknd, Daft Punk         | 2.57 | 2016 |
+
+Question 4.
+| Release period | Streams | Songs | Stream share (%) | Track share (%) |
+|----------------|--------:|------:|-----------------:|----------------:|
+| 2023           | 25,808,484,104  | 175 | 5.27  | 18.36 |
+| 2022           | 116,402,377,962 | 402 | 23.78 | 42.18 |
+| 2018–2021      | 161,413,289,867 | 202 | 32.98 | 21.20 |
+| Before 2018    | 185,834,676,609 | 174 | 37.97 | 18.26 |
+
+
 ## Data
 - [Most Streamed Spotify Songs 2023](https://www.kaggle.com/code/rajatraj0502/most-streamed-spotify-songs-2023) (Kaggle): streams, release date, chart data
 - [Spotify Tracks Dataset](https://www.kaggle.com/code/jessieangelica/spotify-tracks-dataset) (Kaggle): popularity, genre and audio features
