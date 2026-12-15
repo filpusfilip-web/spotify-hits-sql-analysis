@@ -17,6 +17,22 @@ with a catalog of 114,000 tracks across 125 genres.
    danceability or energy?
 
 ## Results
+###Question 1.
+| Rank | Track | Artist | Streams (bn) | Popularity |
+|-----:|-------|--------|-------------:|-----------:|
+| 1  | Blinding Lights   | The Weeknd                 | 3.70 | 91 |
+| 2  | Shape of You      | Ed Sheeran                 | 3.56 | 86 |
+| 3  | Someone You Loved | Lewis Capaldi              | 2.89 | 87 |
+| 4  | Dance Monkey      | Tones and I                | 2.86 | 53 |
+| 5  | One Dance         | Drake, WizKid, Kyla        | 2.71 | 85 |
+| 6  | Stay              | The Kid Laroi, Justin Bieber | 2.67 | 89 |
+| 7  | Believer          | Imagine Dragons            | 2.59 | 88 |
+| 8  | Closer            | The Chainsmokers, Halsey   | 2.59 | 84 |
+| 9  | Starboy           | The Weeknd, Daft Punk      | 2.57 | 90 |
+| 10 | Perfect           | Ed Sheeran                 | 2.56 | 87 |
+
+*451 of 952 hits (47%) were found in the catalog after matching on normalized track name. Popularity (0–100) reflects recent plays, not lifetime streams.*
+
 ### Question 3.
 | Rank | Artist          | Streams (bn) | Share (%) |
 |-----:|-----------------|-------------:|----------:|
