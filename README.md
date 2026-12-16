@@ -102,6 +102,7 @@ with a catalog of 114,000 tracks across 125 genres.
 
 ## Method
 - SQL in Google BigQuery.
+- Data collected from Kaggle
 - Anthropic's Claude and Google's Gemini used for gathering information, clarification and structuring GitHub content.
 
 ## Key Insights
