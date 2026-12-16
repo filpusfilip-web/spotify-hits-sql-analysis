@@ -97,8 +97,8 @@ with a catalog of 114,000 tracks across 125 genres.
 
 
 ## Data
-- [Most Streamed Spotify Songs 2023](https://www.kaggle.com/code/rajatraj0502/most-streamed-spotify-songs-2023) (Kaggle): streams, release date, chart data
-- [Spotify Tracks Dataset](https://www.kaggle.com/code/jessieangelica/spotify-tracks-dataset) (Kaggle): popularity, genre and audio features
+- [Most Streamed Spotify Songs 2023](https://www.kaggle.com/code/rajatraj0502/most-streamed-spotify-songs-2023) (Kaggle): streams, release date, artist, track, danceability, valence, bpm, energy
+- [Spotify Tracks Dataset](https://www.kaggle.com/code/jessieangelica/spotify-tracks-dataset) (Kaggle): popularity, genre, track_id, track_name, artist_name, valence, tempo (bpm), danceability, energy
 
 ## Method
 SQL in Google BigQuery. (To be completed)
@@ -107,6 +107,7 @@ SQL in Google BigQuery. (To be completed)
 (To be completed)
 
 ## Limitations
-- Royalty figures are rough estimates, not actual payouts.
+- Royalty figures are rough estimates made by Google Gemini, due to the complex cost structure of Spotify's royalty pool it should not be   interpreted as actual payouts.
 - The datasets are matched on track and artist name, which may miss
   some songs due to differences in spelling.
+- Popularity column used for each track may override other tracks and artists when using MAX() function
