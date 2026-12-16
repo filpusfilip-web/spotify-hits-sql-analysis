@@ -1,6 +1,6 @@
 --Which of 2023's most streamed songs appear in the full track catalog, and how popular are they there?
 --Matching on normalized track name only (LOWER + TRIM), see 01a for match rate (451 of 952 hits matched)
---Popularity (0-100) reflects recent plays, not lifetime streams, e.g. Dance Monkey has 53 and Christmas songs score close to 0
+--Popularity (0-100) reflects recent plays, not lifetime streams, e.g. Dance Monkey has 53
 --Limitation: different songs with the same title can match, e.g. "flowers" by Lauren Spencer Smith gets Miley Cyrus' popularity
 
 WITH top2023_clean AS(
