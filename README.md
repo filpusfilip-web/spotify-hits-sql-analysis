@@ -101,8 +101,8 @@ with a catalog of 114,000 tracks across 125 genres.
 - [Spotify Tracks Dataset](https://www.kaggle.com/code/jessieangelica/spotify-tracks-dataset) (Kaggle): popularity, genre, track_id, track_name, artist_name, valence, tempo (bpm), danceability, energy
 
 ## Method
-SQL in Google BigQuery.
-Anthropic's Claude and Google's Gemini used for gathering information, clarification and structuring GitHub content.
+- SQL in Google BigQuery.
+- Anthropic's Claude and Google's Gemini used for gathering information, clarification and structuring GitHub content.
 
 ## Key Insights
 (To be completed)
