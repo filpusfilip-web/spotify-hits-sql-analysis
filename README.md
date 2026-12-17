@@ -33,6 +33,22 @@ with a catalog of 114,000 tracks across 125 genres.
 
 *451 of 952 hits (47%) were found in the catalog after matching on normalized track name. Popularity (0–100) reflects recent plays, not lifetime streams.*
 
+### Question 2.
+| Rank | Artist         | Top 2023 hits | Catalog tracks |
+|-----:|----------------|--------------:|---------------:|
+| 1    | Bad Bunny      | 40 | 64 |
+| 2    | Taylor Swift   | 38 | 13 |
+| 3    | The Weeknd     | 37 | 28 |
+| 4    | Kendrick Lamar | 23 | 8  |
+| 5    | SZA            | 23 | 3  |
+| 6    | Feid           | 21 | 28 |
+| 7    | Drake          | 19 | 17 |
+| 8    | Harry Styles   | 17 | 2  |
+| 9    | 21 Savage      | 14 | 4  |
+| 10   | Ed Sheeran     | 14 | 28 |
+
+*457 of 698 artists (65%) on the 2023 list also appear in the catalog. Collaborations are split into separate artists, so a featured artist counts the track too. Top 10 shown to keep the result presentable.*
+
 ### Question 3.
 | Rank | Artist          | Streams (bn) | Share (%) |
 |-----:|-----------------|-------------:|----------:|

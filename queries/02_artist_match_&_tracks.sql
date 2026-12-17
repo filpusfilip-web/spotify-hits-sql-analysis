@@ -25,4 +25,19 @@ h.artist, h.top2023_hits, l.catalog_tracks
 FROM artist_hits AS h
 INNER JOIN list_tracks AS l
 ON l.artist = h.artist
-ORDER BY h.top2023_hits DESC ; 
+ORDER BY h.top2023_hits DESC
+LIMIT 10; --only top 10 shown to keep the result presentable, full result is 457 artists
+
+--Result: 457 of 698 artists in top2023 (65%) also appear in the catalog
+--artist         | top2023_hits | catalog_tracks
+--bad bunny      | 40           | 64
+--taylor swift   | 38           | 13
+--the weeknd     | 37           | 28
+--kendrick lamar | 23           | 8
+--sza            | 23           | 3
+--feid           | 21           | 28
+--drake          | 19           | 17
+--harry styles   | 17           | 2
+--21 savage      | 14           | 4
+--ed sheeran     | 14           | 28
+
