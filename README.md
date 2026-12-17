@@ -116,6 +116,14 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 - 
 - [Spotify Tracks Dataset](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset) (Kaggle): ~114,000 tracks, 1,000 per genre. Used columns: `track_id`, `track_name`, `artists`, `track_genre`, `popularity`, `tempo`, `danceability`, `energy`, `valence`
 
+## How to Reproduce
+1. Download both CSV files from the links under **Data**.
+2. In Google BigQuery (the free Sandbox works), create a dataset named `Spitfy_hits`. (I misspelled which if you name it `Spotify_hits``, which requires you to rewrite the call on this dataset in alla files)
+3. Upload the files as tables named `top2023` and `tracks`, with schema auto-detect enabled.
+4. Run the files in `queries/` in numerical order (01a → 06).
+
+Note: BigQuery renames `artist(s)_name` to `artist_s__name` on upload.
+
 ## Method
 - SQL in Google BigQuery.
 - Data collected from Kaggle
@@ -157,3 +165,4 @@ The 2023 chart is dominated by recent releases: 60% of the songs came out in 202
   some songs due to differences in spelling.
 - Popularity column used for each track may override other tracks and artists when using MAX() function.
 - Query for question 2 allows featured artists to include songs in their separate discography, thereby number of artists may differ from other results in this project - for example Drake, WizKid, Kyla from results in Question 1 are divided and defined as separate artists.
+- Questions answered in this project was not queried in order, i completed 3-6 before 1 and 2 which may cause differences in interpretations and outputs.
