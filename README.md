@@ -64,19 +64,6 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 
 **The top 10 artists account for 19.21 % of all streams.**
 
-| Rank | Track             | Artist                        | Streams (bn) | Released |
-|-----:|-------------------|-------------------------------|-------------:|---------:|
-| 1    | Blinding Lights   | The Weeknd                    | 3.70 | 2019 |
-| 2    | Shape of You      | Ed Sheeran                    | 3.56 | 2017 |
-| 3    | Someone You Loved | Lewis Capaldi                 | 2.89 | 2018 |
-| 4    | Dance Monkey      | Tones and I                   | 2.86 | 2019 |
-| 5    | Sunflower         | Post Malone, Swae Lee         | 2.81 | 2018 |
-| 6    | One Dance         | Drake, WizKid, Kyla           | 2.71 | 2016 |
-| 7    | STAY              | Justin Bieber, The Kid Laroi  | 2.67 | 2021 |
-| 8    | Believer          | Imagine Dragons               | 2.59 | 2017 |
-| 9    | Closer            | The Chainsmokers, Halsey      | 2.59 | 2016 |
-| 10   | Starboy           | The Weeknd, Daft Punk         | 2.57 | 2016 |
-
 ### Question 4. [04a](queries/04a_release_year.sql), [04b](queries/04b_release_year.sql)
 | Release period | Streams | Songs | Stream share (%) | Track share (%) |
 |----------------|--------:|------:|-----------------:|----------------:|
