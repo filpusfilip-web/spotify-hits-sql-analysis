@@ -117,7 +117,7 @@ Note: BigQuery renames `artist(s)_name` to `artist_s__name` on upload.
 
 ## Method
 **SQL techniques:** CTEs · window functions (`SUM() OVER()`, `RANK()`) · joins (`INNER`, `LEFT`, `CROSS`) · `UNION ALL` · aggregate functions (`COUNT`, `SUM`, `AVG`, `MAX`) with `GROUP BY` · `CASE WHEN` · normalization (`LOWER(TRIM())`, `DISTINCT`, `SAFE_CAST`) · array handling (`SPLIT` + `UNNEST`)
-- SQL in Google BigQuery. Data collected from Kaggle
+- SQL in Google BigQuery. Data collected from Kaggle.
 - Anthropic's Claude and Google's Gemini used for gathering information and structuring of GitHub content as well as revising final touches in SQL-files.
 
 ## Key Insights
@@ -132,7 +132,7 @@ Catalog counts should therefore not be read as full discographies. Only Bad Bunn
 ### Question 3.
 The Weeknd leads with 14.2 billion lifetime streams (2.9% of all streams on the list), roughly 1.7 streams per person on Earth. Five artists exceed one stream per person.
 
-None of the top 10 songs were released in 2023; the oldest dates back to 2016. The list therefore measures the most streamed songs in 2023, not the biggest new releases. A natural follow-up is to rank songs released in 2023 only.See Q1 or Q4.
+None of the top 10 songs were released in 2023 (see Q1); the oldest dates back to 2016. The list therefore measures the most streamed songs in 2023, not the biggest new releases. A natural follow-up is to rank songs released in 2023 only.
 
 Broken down by region, this kind of data could support decisions on artist partnerships, pricing and local editorial playlists.
 
@@ -153,5 +153,5 @@ The 2023 chart is dominated by recent releases: 60% of the songs came out in 202
 ## Limitations
 - Royalty figures are rough estimates based on public industry rates (https://labelgrid.com/tools/spotify-royalty-calculator/) and should not be read as actual payouts.
 - The datasets are matched on track and artist name, which may miss some songs due to differences in spelling.
-- Popularity column used for each track may override other tracks and artists when using MAX() function.
+- When a track name appears several times in the catalog, the highest popularity value is used.
 - Query for question 2 allows featured artists to include songs in their separate discography, thereby number of artists may differ from other results in this project - for example Drake, WizKid, Kyla from results in Question 1 are divided and defined as separate artists.
