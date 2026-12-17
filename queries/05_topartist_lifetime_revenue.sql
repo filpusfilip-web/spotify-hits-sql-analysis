@@ -1,4 +1,4 @@
---What might the top artists have earned from streaming? (assumed payout USD 0.003-0.005 per stream)
+--What are the top artists' estimated lifetime Spotify earnings from their 2023 chart songs?
 
 WITH top2023_clean AS(
 SELECT
