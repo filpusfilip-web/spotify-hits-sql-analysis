@@ -32,7 +32,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 
 *451 of 952 hits (47%) were found in the catalog after matching on normalized track name. Popularity (0–100) reflects recent plays, not lifetime streams.*
 
-### Question 2. [02](
+### Question 2. [02](queries/02_artist_match.sql)
 | Rank | Artist         | Top 2023 hits | Catalog tracks |
 |-----:|----------------|--------------:|---------------:|
 | 1    | Bad Bunny      | 40 | 64 |
