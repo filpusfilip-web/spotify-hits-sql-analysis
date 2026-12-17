@@ -113,19 +113,32 @@ with a catalog of 114,000 tracks across 125 genres.
 
 
 ## Data
-- [Most Streamed Spotify Songs 2023](https://www.kaggle.com/code/rajatraj0502/most-streamed-spotify-songs-2023) (Kaggle): streams, release date, artist, track, danceability, valence, bpm, energy
-- [Spotify Tracks Dataset](https://www.kaggle.com/code/jessieangelica/spotify-tracks-dataset) (Kaggle): popularity, genre, track_id, track_name, artist_name, valence, tempo (bpm), danceability, energy
+- [Most Streamed Spotify Songs 2023](https://www.kaggle.com/code/rajatraj0502/most-streamed-spotify-songs-2023) (Kaggle): USED COLUMNS; streams, release date, artist, track, danceability, valence, bpm, energy
+- [Spotify Tracks Dataset](https://www.kaggle.com/code/jessieangelica/spotify-tracks-dataset) (Kaggle): USED COLUMNS; popularity, genre, track_id, track_name, artist_name, valence, tempo (bpm), danceability, energy
 
 ## Method
 - SQL in Google BigQuery.
 - Data collected from Kaggle
-- Anthropic's Claude and Google's Gemini used for gathering information, clarification and structuring GitHub content.
+- Anthropic's Claude and Google's Gemini used for gathering information and structuring of GitHub content as well as revising final touches in SQL-files.
 
 ## Key Insights
-(To be completed)
+### Question 1.
+
+### Question 2.
+
+### Question 3.
+
+### Question 4.
+
+### Question 5.
+
+### Question 6.
+
+### Summary
 
 ## Limitations
 - Royalty figures are rough estimates made by Google Gemini, due to the complex cost structure of Spotify's royalty pool it should not be   interpreted as actual payouts.
 - The datasets are matched on track and artist name, which may miss
   some songs due to differences in spelling.
-- Popularity column used for each track may override other tracks and artists when using MAX() function
+- Popularity column used for each track may override other tracks and artists when using MAX() function.
+- Query for question 2 allows featured artists to include songs in their separate discography, thereby number of artists may differ from other results in this project - for example Drake, WizKid, Kyla from results in Question 1 are divided and defined as separate artists.
