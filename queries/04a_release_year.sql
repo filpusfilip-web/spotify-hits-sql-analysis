@@ -17,3 +17,6 @@ FROM top2023_clean
 WHERE streams IS NOT NULL --streams for "Love Grows" is non-numeric in the source; SAFE_CAST returns NULL, so the row is excluded (953 → 952)
 GROUP BY year
 ORDER BY year DESC;
+
+--Result: 952 songs from 50 release years, from 1930 to 2023
+--2023: 175 (18.38 %), 2022: 402 (42.23 %), 2021: 119 (12.5 %), all other years below 4 % each

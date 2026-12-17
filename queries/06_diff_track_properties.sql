@@ -26,3 +26,8 @@ WHERE SAFE_CAST(streams AS INT64) IS NOT NULL --excludes "Love Grows" (non-numer
 SELECT * FROM avg_tracks
 UNION ALL
 SELECT * FROM avg_top2023;
+
+--Result:
+--dataset    | avg_bpm | avg_danceability | avg_energy | avg_valence
+--All tracks | 122     | 56               | 63         | 47
+--Top 2023   | 123     | 67               | 64         | 51

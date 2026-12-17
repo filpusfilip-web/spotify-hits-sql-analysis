@@ -32,3 +32,10 @@ ROUND(COUNT(*)*100/SUM(COUNT(*))OVER(),2) AS track_share_pct
 FROM group_period
 GROUP BY release_period
 ORDER BY MIN(year) DESC;
+
+--Result:
+--release_period | period_streams  | songs | stream_share_pct | track_share_pct
+--2023           | 25808484104     | 175   | 5.27             | 18.38
+--2022           | 116402377962    | 402   | 23.78            | 42.23
+--2018-2021      | 161413289867    | 202   | 32.98            | 21.22
+--Before 2018    | 185834676609    | 173   | 37.97            | 18.17
