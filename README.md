@@ -72,6 +72,11 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 | 2018–2021      | 161,413,289,867 | 202 | 32.98 | 21.22 |
 | Before 2018    | 185,834,676,609 | 173 | 37.97 | 18.17 |
 
+![Share of streams and tracks by release period](images/q4_sharers_vs_period.png)
+
+![Streams by release period](images/q4_streams_period.png)
+
+
 ### Question 5. [05](queries/05_topartist_lifetime_revenue.sql)
 | Rank | Artist          | Streams (bn) | Revenue low (USD m) | Revenue high (USD m) |
 |-----:|-----------------|-------------:|--------------------:|---------------------:|
