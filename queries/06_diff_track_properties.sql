@@ -1,4 +1,4 @@
---Do 2023's hits differ from the average spotify track dataset in tempo, danceability or energy?
+--Do 2023's hits differ from the average spotify track dataset in tempo, danceability, energy or valence?
 --No NULL values in tempo, danceability and energy from tracks dataset
 --tracks has one row per genre, DISTINCT reduces to one row per track_id and does not skew results
 WITH avg_tracks AS(
@@ -8,7 +8,7 @@ ROUND(AVG(tempo),0) AS avg_bpm,
 ROUND(AVG(danceability*100),0) AS avg_danceability, --converted to align with columns from top2023
 ROUND(AVG(energy*100),0) AS avg_energy, --converted to align with columns from top2023
 ROUND(AVG(valence*100),0) AS avg_valence --converted to align with columns from top2023
-FROM (SELECT DISTINCT track_id AS dis_id, tempo, danceability, energy, valence FROM Spitfy_hits.tracks)
+FROM (SELECT DISTINCT track_id, tempo, danceability, energy, valence FROM Spitfy_hits.tracks)
 )
 ,
 avg_top2023 AS(
@@ -19,13 +19,10 @@ ROUND(AVG(`danceability_%`),0) AS avg_danceability,
 ROUND(AVG(`energy_%`),0) AS avg_energy,
 ROUND(AVG(`valence_%`),0) AS avg_valence
 FROM Spitfy_hits.top2023
-),
-
---Identical data which can be appended vertically, thereby uses UNION ALL
-unions AS(
-SELECT * FROM avg_tracks
-UNION ALL
-SELECT * FROM avg_top2023
+WHERE SAFE_CAST(streams AS INT64) IS NOT NULL --excludes "Love Grows" (non-numeric streams), same 952 base as the other queries
 )
 
-SELECT * FROM unions;
+--Same columns in both CTEs, so the rows can be stacked with UNION ALL
+SELECT * FROM avg_tracks
+UNION ALL
+SELECT * FROM avg_top2023;
