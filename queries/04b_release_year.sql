@@ -1,4 +1,4 @@
---How are 2023's top songs distributed by release period, by number of songs and by streams?
+--How are 2023's top songs distributed by release year? Are the biggest hits new releases or older songs?
 --Periods grouped from the yearly breakdown in 04a
 
 WITH top2023_clean AS(
