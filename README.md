@@ -118,7 +118,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 
 ## How to Reproduce
 1. Download both CSV files from the links under **Data**.
-2. In Google BigQuery (the free Sandbox works), create a dataset named `Spitfy_hits`. (I misspelled upon creation meaning if you name it `Spotify_hits`, it will requires you to rewrite the call on this dataset in alla files)
+2. In Google BigQuery (the free Sandbox works), create a dataset named `Spitfy_hits`. (I misspelled upon creation meaning if you name it `Spotify_hits`, it will require you to rewrite the call on this dataset in all files)
 3. Upload the files as tables named `top2023` and `tracks`, with schema auto-detect enabled.
 4. Run the files in `queries/` in numerical order (01a → 06).
 
