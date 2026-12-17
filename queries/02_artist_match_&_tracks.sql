@@ -1,5 +1,10 @@
 --Which artists appear in both datasets, and how many tracks do they have in each?
 --LOWER(TRIM()) ensures all potential matches are included when joining in query
+/*By checking amount of songs per genre,
+SELECT track_genre, COUNT(*) FROM Spitfy_hits.tracks
+GROUP BY track_genre ORDER BY 2 DESC
+Output shows 1000 songs per genre.*/
+
 WITH artist_hits AS(
 SELECT 
 LOWER(TRIM(one_artist)) AS artist,
