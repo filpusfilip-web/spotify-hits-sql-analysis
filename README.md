@@ -160,7 +160,7 @@ Top 2023 hits score clearly higher on danceability (67 vs 56) and somewhat highe
 The 2023 chart is dominated by recent releases: 60% of the songs came out in 2022–2023. Yet older songs collect a disproportionate share of streams, largely because lifetime streams reward time on the platform. Among the traits measured, hits stand out mainly through higher danceability and slightly more positive valence. Whether early success predicts long-term relevance cannot be answered with this data, and would require tracking streams over time.
 
 ## Limitations
-- Royalty figures are rough estimates made by Google Gemini, due to the complex cost structure of Spotify's royalty pool it should not be   interpreted as actual payouts.
+- Rbased on public industry estimates (https://labelgrid.com/tools/spotify-royalty-calculator/)
 - The datasets are matched on track and artist name, which may miss
   some songs due to differences in spelling.
 - Popularity column used for each track may override other tracks and artists when using MAX() function.
