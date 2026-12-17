@@ -16,7 +16,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
    danceability, energy or valence?
 
 ## Results
-### Question 1.
+### Question 1. [01a](queries/01a_catalog_match.sql) [01b](queries/01b_top10_popularity.sql)
 | Rank | Track | Artist | Streams (bn) | Popularity |
 |-----:|-------|--------|-------------:|-----------:|
 | 1  | Blinding Lights   | The Weeknd                 | 3.70 | 91 |
@@ -32,7 +32,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 
 *451 of 952 hits (47%) were found in the catalog after matching on normalized track name. Popularity (0–100) reflects recent plays, not lifetime streams.*
 
-### Question 2.
+### Question 2. [02](
 | Rank | Artist         | Top 2023 hits | Catalog tracks |
 |-----:|----------------|--------------:|---------------:|
 | 1    | Bad Bunny      | 40 | 64 |
@@ -48,7 +48,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 
 *457 of 698 artists (65%) on the 2023 list also appear in the catalog. Collaborations are split into separate artists, so a featured artist counts the track too. Top 10 shown to keep the result presentable.*
 
-### Question 3.
+### Question 3. [03a](queries/03a_top_artists.sql) [03b](queries/03b_top_artists.sql)
 | Rank | Artist          | Streams (bn) | Share (%) |
 |-----:|-----------------|-------------:|----------:|
 | 1    | The Weeknd      | 14.19 | 2.90 |
@@ -77,7 +77,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 | 9    | Closer            | The Chainsmokers, Halsey      | 2.59 | 2016 |
 | 10   | Starboy           | The Weeknd, Daft Punk         | 2.57 | 2016 |
 
-### Question 4.
+### Question 4. [4a](queries/04a_release_year.sql) [04b](queries/04b_release_year.sql)
 | Release period | Streams | Songs | Stream share (%) | Track share (%) |
 |----------------|--------:|------:|-----------------:|----------------:|
 | 2023           | 25,808,484,104  | 175 | 5.27  | 18.38 |
@@ -85,7 +85,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 | 2018–2021      | 161,413,289,867 | 202 | 32.98 | 21.22 |
 | Before 2018    | 185,834,676,609 | 173 | 37.97 | 18.17 |
 
-### Question 5.
+### Question 5. [05](queries/05_topartist_lifetime_revenue.sql)
 | Rank | Artist          | Streams (bn) | Revenue low (USD m) | Revenue high (USD m) |
 |-----:|-----------------|-------------:|--------------------:|---------------------:|
 | 1    | The Weeknd      | 14.19 | 42.6 | 70.9 |
@@ -101,7 +101,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 
 *Estimated lifetime streaming revenue from songs on the 2023 list, assuming USD 0.003–0.005 per stream. Revenue is shared between labels, songwriters and artists, so the artist's own share is lower.*
 
-### Question 6.
+### Question 6. [06](queries/06_diff_track_properties.sql)
 | Dataset    | Tempo (BPM) | Danceability | Energy | Valence |
 |------------|------------:|-------------:|-------:|--------:|
 | All tracks | 122 | 56 | 63 | 47 |
@@ -112,8 +112,9 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 
 
 ## Data
-- [Most Streamed Spotify Songs 2023](https://www.kaggle.com/code/rajatraj0502/most-streamed-spotify-songs-2023) (Kaggle): USED COLUMNS; streams, release date, artist, track, danceability, valence, bpm, energy
-- [Spotify Tracks Dataset](https://www.kaggle.com/code/jessieangelica/spotify-tracks-dataset) (Kaggle): USED COLUMNS; popularity, genre, track_id, track_name, artist_name, valence, tempo (bpm), danceability, energy
+- [Most Streamed Spotify Songs 2023](https://www.kaggle.com/datasets/nelgiriyewithana/top-spotify-songs-2023) (Kaggle): 953 tracks (952 after cleaning) with lifetime stream counts. Used columns: `track_name`, `artist_s__name`, `streams`, `released_year`, `bpm`, `danceability_%`, `energy_%`, `valence_%`
+- 
+- [Spotify Tracks Dataset](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset) (Kaggle): ~114,000 tracks, 1,000 per genre. Used columns: `track_id`, `track_name`, `artists`, `track_genre`, `popularity`, `tempo`, `danceability`, `energy`, `valence`
 
 ## Method
 - SQL in Google BigQuery.
