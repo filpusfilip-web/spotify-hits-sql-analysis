@@ -123,18 +123,37 @@ with a catalog of 114,000 tracks across 125 genres.
 
 ## Key Insights
 ### Question 1.
+Dance Monkey ranks among the most streamed songs, yet scores only 53 in popularity, compared to 84–91 for the rest of the top 10. Since Spotify's popularity score is driven mainly by recent listening, this suggests a song that peaked earlier and has since cooled off. High total streams and current popularity measure different things.
 
 ### Question 2.
+By checking amount of songs per genre,
+SELECT track_genre, COUNT(*) FROM Spitfy_hits.tracks
+GROUP BY track_genre ORDER BY 2 DESC
+Output shows 1000 songs per genre.
+
+457 of 698 artists (65%) on the 2023 top list also appear in the catalogue. The gap is largely explained by how the catalogue was built: it contains a fixed sample of 1,000 tracks per genre, so many artists are simply not included. A smaller share may come from spelling differences between the datasets.
+
+Catalogue counts should therefore not be read as full discographies. Only Bad Bunny, Feid and Ed Sheeran have more tracks in the catalogue than on the 2023 list.
 
 ### Question 3.
+The Weeknd leads with 14.2 billion lifetime streams (2.9% of all streams on the list), roughly 1.7 streams per person on Earth . Five artists exceed one stream per person.
+
+None of the top 10 songs were released in 2023; the oldest dates back to 2016. The list therefore measures the most streamed songs in 2023, not the biggest new releases. A natural follow-up is to rank songs released in 2023 only.
+
+Broken down by region, this kind of data could support decisions on artist partnerships, pricing and local editorial playlists.
 
 ### Question 4.
+42% of the songs on the list were released in 2022, consistent with charts being driven by recent releases. Yet songs released before 2018 make up only 18% of the tracks but 38% of the streams.
+
+Part of this is time: older songs have had more years to collect streams, so the data cannot prove they are "timeless". Still, the pattern supports giving catalogue hits visibility, for example through decade playlists that reach both younger listeners and those revisiting older music.
 
 ### Question 5.
+The Weeknd's tracks on the 2023 list generated an estimated $42.6–70.9 million, assuming $0.003–0.005 per stream. This covers Spotify streams only, not YouTube, radio or other platforms. The amount is paid to rights holders and is split between labels, publishers, songwriters, producers and featured artists, so the artist's own share is considerably lower.
 
 ### Question 6.
+Top 2023 hits score clearly higher on danceability (67 vs 56) and somewhat higher on valence (51 vs 47), while tempo and energy are nearly identical. Hits appear to be more danceable and slightly more positive, though this shows an association, not a cause.
 
-### Summary
+### Conclusion
 
 ## Limitations
 - Royalty figures are rough estimates made by Google Gemini, due to the complex cost structure of Spotify's royalty pool it should not be   interpreted as actual payouts.
