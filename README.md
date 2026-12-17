@@ -1,6 +1,6 @@
 # What Makes a Spotify Hit?
 
-Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with a 114k-track catalogue. Recent releases dominate the chart, but songs released before 2018 drive 38% of streams from just 18% of tracks. Hits stand out mainly through higher danceability.
+Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with a 114k-track catalog. Recent releases dominate the chart, but songs released before 2018 drive 38% of streams from just 18% of tracks. Hits stand out mainly through higher danceability.
 
 ## Questions
 1. Which of 2023's most streamed songs appear in the full track catalog,
@@ -10,7 +10,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
    total streams do they account for?
 4. How are 2023's top songs distributed by release year?
    Are the biggest hits new releases or older songs?
-5. What might the top artists have earned by 2023?
+5. What are the top artists' estimated lifetime Spotify earnings from their 2023 chart songs?
    (Estimate based on an assumed payout of USD 0.003–0.005 per stream.)
 6. Do 2023's hits differ from the average track in tempo,
    danceability, energy or valence?
@@ -77,7 +77,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 | 9    | Closer            | The Chainsmokers, Halsey      | 2.59 | 2016 |
 | 10   | Starboy           | The Weeknd, Daft Punk         | 2.57 | 2016 |
 
-### Question 4. [4a](queries/04a_release_year.sql), [04b](queries/04b_release_year.sql)
+### Question 4. [04a](queries/04a_release_year.sql), [04b](queries/04b_release_year.sql)
 | Release period | Streams | Songs | Stream share (%) | Track share (%) |
 |----------------|--------:|------:|-----------------:|----------------:|
 | 2023           | 25,808,484,104  | 175 | 5.27  | 18.38 |
@@ -113,7 +113,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 
 ## Data
 - [Most Streamed Spotify Songs 2023](https://www.kaggle.com/datasets/nelgiriyewithana/top-spotify-songs-2023) (Kaggle): 953 tracks (952 after cleaning) with lifetime stream counts. Used columns: `track_name`, `artist_s__name`, `streams`, `released_year`, `bpm`, `danceability_%`, `energy_%`, `valence_%`
-- 
+  
 - [Spotify Tracks Dataset](https://www.kaggle.com/datasets/maharshipandya/-spotify-tracks-dataset) (Kaggle): ~114,000 tracks, 1,000 per genre. Used columns: `track_id`, `track_name`, `artists`, `track_genre`, `popularity`, `tempo`, `danceability`, `energy`, `valence`
 
 ## How to Reproduce
@@ -134,12 +134,12 @@ Note: BigQuery renames `artist(s)_name` to `artist_s__name` on upload.
 Dance Monkey ranks among the most streamed songs, yet scores only 53 in popularity, compared to 84–91 for the rest of the top 10. Since Spotify's popularity score is driven mainly by recent listening, this suggests a song that peaked earlier and has since cooled off. High total streams and current popularity measure different things.
 
 ### Question 2.
-457 of 698 artists (65%) on the 2023 top list also appear in the catalogue. The gap is largely explained by how the catalogue was built: it contains a fixed sample of 1,000 tracks per genre, so many artists are simply not included. A smaller share may come from spelling differences between the datasets.
+457 of 698 artists (65%) on the 2023 top list also appear in the catalog. The gap is largely explained by how the catalog was built: it contains a fixed sample of 1,000 tracks per genre, so many artists are simply not included. A smaller share may come from spelling differences between the datasets.
 
-Catalogue counts should therefore not be read as full discographies. Only Bad Bunny, Feid and Ed Sheeran have more tracks in the catalogue than on the 2023 list.
+Catalog counts should therefore not be read as full discographies. Only Bad Bunny, Feid and Ed Sheeran have more tracks in the catalog than on the 2023 list.
 
 ### Question 3.
-The Weeknd leads with 14.2 billion lifetime streams (2.9% of all streams on the list), roughly 1.7 streams per person on Earth . Five artists exceed one stream per person.
+The Weeknd leads with 14.2 billion lifetime streams (2.9% of all streams on the list), roughly 1.7 streams per person on Earth. Five artists exceed one stream per person.
 
 None of the top 10 songs were released in 2023; the oldest dates back to 2016. The list therefore measures the most streamed songs in 2023, not the biggest new releases. A natural follow-up is to rank songs released in 2023 only.
 
@@ -148,7 +148,7 @@ Broken down by region, this kind of data could support decisions on artist partn
 ### Question 4.
 42% of the songs on the list were released in 2022, consistent with charts being driven by recent releases. Yet songs released before 2018 make up only 18% of the tracks but 38% of the streams.
 
-Part of this is time: older songs have had more years to collect streams, so the data cannot prove they are "timeless". Still, the pattern supports giving catalogue hits visibility, for example through decade playlists that reach both younger listeners and those revisiting older music.
+Part of this is time: older songs have had more years to collect streams, so the data cannot prove they are "timeless". Still, the pattern supports giving catalog hits visibility, for example through decade playlists that reach both younger listeners and those revisiting older music.
 
 ### Question 5.
 The Weeknd's tracks on the 2023 list generated an estimated $42.6–70.9 million, assuming $0.003–0.005 per stream. This covers Spotify streams only, not YouTube, radio or other platforms. The amount is paid to rights holders and is split between labels, publishers, songwriters, producers and featured artists, so the artist's own share is considerably lower.
@@ -165,4 +165,4 @@ The 2023 chart is dominated by recent releases: 60% of the songs came out in 202
   some songs due to differences in spelling.
 - Popularity column used for each track may override other tracks and artists when using MAX() function.
 - Query for question 2 allows featured artists to include songs in their separate discography, thereby number of artists may differ from other results in this project - for example Drake, WizKid, Kyla from results in Question 1 are divided and defined as separate artists.
-- Questions answered in this project was not queried in order, i completed 3-6 before 1 and 2 which may cause differences in interpretations and outputs.
+- Questions answered in this project were not queried in order, completed 3-6 before 1 and 2 which may cause differences in interpretations and outputs.
