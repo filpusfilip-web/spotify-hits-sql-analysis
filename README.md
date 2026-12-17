@@ -16,7 +16,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
    danceability, energy or valence?
 
 ## Results
-### Question 1. [01a](queries/01a_catalog_match.sql) [01b](queries/01b_top10_popularity.sql)
+### Question 1. [01a](queries/01a_catalog_match.sql), [01b](queries/01b_top10_popularity.sql)
 | Rank | Track | Artist | Streams (bn) | Popularity |
 |-----:|-------|--------|-------------:|-----------:|
 | 1  | Blinding Lights   | The Weeknd                 | 3.70 | 91 |
@@ -48,7 +48,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 
 *457 of 698 artists (65%) on the 2023 list also appear in the catalog. Collaborations are split into separate artists, so a featured artist counts the track too. Top 10 shown to keep the result presentable.*
 
-### Question 3. [03a](queries/03a_top_artists.sql) [03b](queries/03b_top_artists.sql)
+### Question 3. [03a](queries/03a_top_artists.sql), [03b](queries/03b_top_artists.sql)
 | Rank | Artist          | Streams (bn) | Share (%) |
 |-----:|-----------------|-------------:|----------:|
 | 1    | The Weeknd      | 14.19 | 2.90 |
@@ -77,7 +77,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 | 9    | Closer            | The Chainsmokers, Halsey      | 2.59 | 2016 |
 | 10   | Starboy           | The Weeknd, Daft Punk         | 2.57 | 2016 |
 
-### Question 4. [4a](queries/04a_release_year.sql) [04b](queries/04b_release_year.sql)
+### Question 4. [4a](queries/04a_release_year.sql), [04b](queries/04b_release_year.sql)
 | Release period | Streams | Songs | Stream share (%) | Track share (%) |
 |----------------|--------:|------:|-----------------:|----------------:|
 | 2023           | 25,808,484,104  | 175 | 5.27  | 18.38 |
