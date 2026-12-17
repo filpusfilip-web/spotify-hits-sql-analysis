@@ -74,9 +74,6 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 
 ![Share of streams and tracks by release period](images/q4_sharers_vs_period.png)
 
-![Streams by release period](images/q4_streams_period.png)
-
-
 ### Question 5. [05](queries/05_topartist_lifetime_revenue.sql)
 | Rank | Artist          | Streams (bn) | Revenue low (USD m) | Revenue high (USD m) |
 |-----:|-----------------|-------------:|--------------------:|---------------------:|
@@ -101,6 +98,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 | Difference | +1  | **+11** | +1 | +4 |
 
 *Danceability, energy and valence on a 0–100 scale. All tracks deduplicated to one row per track_id.*
+
 *Difference calculated by hand*
 
 
@@ -111,7 +109,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 
 ## How to Reproduce
 1. Download both CSV files from the links under **Data**.
-2. In Google BigQuery (the free Sandbox works), create a dataset named `Spitfy_hits`. (I misspelled upon creation meaning if you name it `Spotify_hits`, it will require you to rewrite the call on this dataset in all files)
+2. In Google BigQuery (the free Sandbox works), create a dataset named `Spitfy_hits`. (Note: the dataset name is misspelled in all queries. If you use another name, update the dataset reference in each file.)
 3. Upload the files as tables named `top2023` and `tracks`, with schema auto-detect enabled.
 4. Run the files in `queries/` in numerical order (01a → 06).
 
@@ -119,8 +117,7 @@ Note: BigQuery renames `artist(s)_name` to `artist_s__name` on upload.
 
 ## Method
 **SQL techniques:** CTEs · window functions (`SUM() OVER()`, `RANK()`) · joins (`INNER`, `LEFT`, `CROSS`) · `UNION ALL` · aggregate functions (`COUNT`, `SUM`, `AVG`, `MAX`) with `GROUP BY` · `CASE WHEN` · normalization (`LOWER(TRIM())`, `DISTINCT`, `SAFE_CAST`) · array handling (`SPLIT` + `UNNEST`)
-- SQL in Google BigQuery.
-- Data collected from Kaggle
+- SQL in Google BigQuery. Data collected from Kaggle
 - Anthropic's Claude and Google's Gemini used for gathering information and structuring of GitHub content as well as revising final touches in SQL-files.
 
 ## Key Insights
@@ -135,7 +132,7 @@ Catalog counts should therefore not be read as full discographies. Only Bad Bunn
 ### Question 3.
 The Weeknd leads with 14.2 billion lifetime streams (2.9% of all streams on the list), roughly 1.7 streams per person on Earth. Five artists exceed one stream per person.
 
-None of the top 10 songs were released in 2023; the oldest dates back to 2016. The list therefore measures the most streamed songs in 2023, not the biggest new releases. A natural follow-up is to rank songs released in 2023 only.
+None of the top 10 songs were released in 2023; the oldest dates back to 2016. The list therefore measures the most streamed songs in 2023, not the biggest new releases. A natural follow-up is to rank songs released in 2023 only.See Q1 or Q4.
 
 Broken down by region, this kind of data could support decisions on artist partnerships, pricing and local editorial playlists.
 
@@ -158,4 +155,3 @@ The 2023 chart is dominated by recent releases: 60% of the songs came out in 202
 - The datasets are matched on track and artist name, which may miss some songs due to differences in spelling.
 - Popularity column used for each track may override other tracks and artists when using MAX() function.
 - Query for question 2 allows featured artists to include songs in their separate discography, thereby number of artists may differ from other results in this project - for example Drake, WizKid, Kyla from results in Question 1 are divided and defined as separate artists.
-- Questions answered in this project were not queried in order, completed 3-6 before 1 and 2 which may cause differences in interpretations and outputs.
