@@ -126,6 +126,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 Note: BigQuery renames `artist(s)_name` to `artist_s__name` on upload.
 
 ## Method
+**SQL techniques:** CTEs · window functions (`SUM() OVER()`, `RANK()`) · joins (`INNER`, `LEFT`, `CROSS`) · `UNION ALL` · aggregate functions (`COUNT`, `SUM`, `AVG`, `MAX`) with `GROUP BY` · `CASE WHEN` · normalization (`LOWER(TRIM())`, `DISTINCT`, `SAFE_CAST`) · array handling (`SPLIT` + `UNNEST`)
 - SQL in Google BigQuery.
 - Data collected from Kaggle
 - Anthropic's Claude and Google's Gemini used for gathering information and structuring of GitHub content as well as revising final touches in SQL-files.
