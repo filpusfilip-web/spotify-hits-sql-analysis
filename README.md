@@ -154,6 +154,7 @@ The Weeknd's tracks on the 2023 list generated an estimated $42.6–70.9 million
 Top 2023 hits score clearly higher on danceability (67 vs 56) and somewhat higher on valence (51 vs 47), while tempo and energy are nearly identical. Hits appear to be more danceable and slightly more positive, though this shows an association, not a cause.
 
 ### Conclusion
+The 2023 chart is dominated by recent releases: 60% of the songs came out in 2022–2023. Yet older songs collect a disproportionate share of streams, largely because lifetime streams reward time on the platform. Among the traits measured, hits stand out mainly through higher danceability and slightly more positive valence. Whether early success predicts long-term relevance cannot be answered with this data, and would require tracking streams over time.
 
 ## Limitations
 - Royalty figures are rough estimates made by Google Gemini, due to the complex cost structure of Spotify's royalty pool it should not be   interpreted as actual payouts.
