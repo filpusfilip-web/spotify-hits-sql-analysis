@@ -1,7 +1,6 @@
 # What Makes a Spotify Hit?
 
-A SQL analysis comparing Spotify's most streamed songs of 2023
-with a catalog of 114,000 tracks across 125 genres.
+Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with a 114k-track catalogue. Recent releases dominate the chart, but songs released before 2018 drive 38% of streams from just 18% of tracks. Hits stand out mainly through higher danceability.
 
 ## Questions
 1. Which of 2023's most streamed songs appear in the full track catalog,
@@ -11,10 +10,10 @@ with a catalog of 114,000 tracks across 125 genres.
    total streams do they account for?
 4. How are 2023's top songs distributed by release year?
    Are the biggest hits new releases or older songs?
-5. What might the top artists have earned from streaming in 2023?
+5. What might the top artists have earned by 2023?
    (Estimate based on an assumed payout of USD 0.003–0.005 per stream.)
 6. Do 2023's hits differ from the average track in tempo,
-   danceability or energy?
+   danceability, energy or valence?
 
 ## Results
 ### Question 1.
@@ -126,11 +125,6 @@ with a catalog of 114,000 tracks across 125 genres.
 Dance Monkey ranks among the most streamed songs, yet scores only 53 in popularity, compared to 84–91 for the rest of the top 10. Since Spotify's popularity score is driven mainly by recent listening, this suggests a song that peaked earlier and has since cooled off. High total streams and current popularity measure different things.
 
 ### Question 2.
-By checking amount of songs per genre,
-SELECT track_genre, COUNT(*) FROM Spitfy_hits.tracks
-GROUP BY track_genre ORDER BY 2 DESC
-Output shows 1000 songs per genre.
-
 457 of 698 artists (65%) on the 2023 top list also appear in the catalogue. The gap is largely explained by how the catalogue was built: it contains a fixed sample of 1,000 tracks per genre, so many artists are simply not included. A smaller share may come from spelling differences between the datasets.
 
 Catalogue counts should therefore not be read as full discographies. Only Bad Bunny, Feid and Ed Sheeran have more tracks in the catalogue than on the 2023 list.
