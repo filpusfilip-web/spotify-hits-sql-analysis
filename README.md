@@ -109,6 +109,7 @@ Using SQL in BigQuery, I compared Spotify's 952 most-streamed songs of 2023 with
 | Difference | +1  | **+11** | +1 | +4 |
 
 *Danceability, energy and valence on a 0–100 scale. All tracks deduplicated to one row per track_id.*
+*Difference calculated by hand*
 
 
 ## Data
