@@ -1,7 +1,9 @@
+--How are 2023's top songs distributed by release period, by number of songs and by streams?
+--Periods grouped from the yearly breakdown in 04a
+
 WITH top2023_clean AS(
 SELECT
 track_name AS tracks,
-artist_s__name AS artist,
 SAFE_CAST(streams AS INT64) AS streams,
 released_year AS year
 FROM Spitfy_hits.top2023 AS hits2023
@@ -18,7 +20,7 @@ CASE
   ELSE 'Before 2018'
 END AS release_period
 FROM top2023_clean
-
+WHERE streams IS NOT NULL --streams for "Love Grows" is non-numeric in the source; SAFE_CAST returns NULL, so the row is excluded (953 → 952)
 )
 
 SELECT 
@@ -26,7 +28,7 @@ release_period,
 SUM(streams) AS period_streams,
 COUNT(*) AS songs,
 ROUND(SUM(streams)*100/SUM(SUM(streams))OVER(),2) AS stream_share_pct,
-ROUND(COUNT(tracks)*100/SUM(COUNT(tracks))OVER(),2) AS track_share_pct
+ROUND(COUNT(*)*100/SUM(COUNT(*))OVER(),2) AS track_share_pct
 FROM group_period
 GROUP BY release_period
 ORDER BY MIN(year) DESC;
